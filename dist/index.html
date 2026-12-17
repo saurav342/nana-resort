@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101923"><meta name="description" content="The Nana Weekender, an overnight camping getaway for food, music and forest trails in McCluskieganj, Jharkhand."><title>The Nana Weekender · McCluskieganj</title><link rel="stylesheet" href="style.css"><script defer src="map.js"></script><script type="module" src="scene.js"></script><script defer src="rsvp.js"></script></head>
+<body>
+<header class="top"><a class="brand" href="#">NANA<span>✳</span><small>WEEKENDER</small></a><nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#schedule">Schedule</a><a href="#map">Campsite map</a></nav><a class="outline" href="#rsvp">RSVP</a></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div class="intro">
+<p class="eyebrow">McCluskieganj, Jharkhand</p>
+<h1 id="title">Camping<br><strong>Getaway</strong></h1>
+<p class="lede">Join us for a weekend of forest treks, shared meals, music and a night around the campfire.</p>
+<dl class="event-summary"><div><dt>Group size</dt><dd>15 guests</dd></div><div><dt>Stay</dt><dd>Overnight camping</dd></div><div><dt>Dates</dt><dd>To be announced</dd></div></dl>
+<div class="hero-actions"><a class="primary" href="#rsvp">RSVP</a><a class="outline" href="#schedule">Weekend schedule</a></div>
+</div>
+<div class="stage" id="map">
+<div class="stage-top"><span>CAMPSITE MAP</span><span>3D VIEW</span></div>
+<canvas id="grounds" aria-label="Interactive 3D illustration of the campsite" role="img">Illustrated campsite with a campfire, music stage, food stalls and a forest trail.</canvas>
+<div class="map-footer"><p id="map-note" aria-live="polite">Illustrative layout · drag to rotate</p><div class="controls"><button data-turn="-1" aria-label="Rotate left">↶</button><button data-turn="1" aria-label="Rotate right">↷</button></div></div>
+</div>
+</section>
+<section class="experience" id="experience">
+<p class="eyebrow"><span></span> The experience</p><h2>Make a weekend of it.</h2>
+<div class="cards">
+<article><h3>Take the trail</h3><p>Start the day outdoors with trekking and hiking in McCluskieganj.</p><button data-zone="trail">Find the trail on the map</button></article>
+<article><h3>Share a meal</h3><p>Take a break from the trails and get together over food.</p><button data-zone="food">Find the food on the map</button></article>
+<article><h3>Stay for the music</h3><p>Wind down the day with music sessions and time to hang out.</p><button data-zone="music">Find the stage on the map</button></article>
+<article><h3>Camp overnight</h3><p>Gather around the campfire, settle in for a night under canvas, then wake up for breakfast and a Sunday hike.</p><button data-zone="camp">Find the campsite on the map</button></article>
+</div></section>
+<section class="schedule" id="schedule" aria-labelledby="schedule-title">
+<div class="section-wrap"><p class="eyebrow"><span></span> The programme</p><h2 id="schedule-title">The weekend schedule.</h2>
+<p class="section-note">Proposed programme. Dates and session times will be announced.</p>
+<div class="schedule-grid">
+<section class="day" aria-labelledby="day-one"><h3 id="day-one">Saturday</h3><ul>
+<li><span class="activity-tag">TREKS</span><div><strong>Forest trek</strong><p>Head out into the woods to start the weekend.</p></div></li>
+<li><span class="activity-tag">FOOD</span><div><strong>Welcome lunch</strong><p>Gather over a meal after the trek.</p></div></li>
+<li><span class="activity-tag">MUSIC</span><div><strong>Evening music session</strong><p>Meet at the stage for the evening session.</p></div></li>
+<li><span class="activity-tag">CAMP</span><div><strong>Campfire and overnight stay</strong><p>Gather around the fire before settling in for the night.</p></div></li>
+</ul></section>
+<section class="day" aria-labelledby="day-two"><h3 id="day-two">Sunday</h3><ul>
+<li><span class="activity-tag">FOOD</span><div><strong>Breakfast together</strong><p>Fuel up before the day's hike.</p></div></li>
+<li><span class="activity-tag">TREKS</span><div><strong>Sunday hike</strong><p>Get back outdoors for a second walk.</p></div></li>
+<li><span class="activity-tag">FOOD</span><div><strong>Closing lunch</strong><p>Share one last meal before heading home.</p></div></li>
+</ul></section>
+</div></div></section>
+<section class="rsvp" id="rsvp" aria-labelledby="rsvp-title"><div class="section-wrap rsvp-layout">
+<div><p class="eyebrow"><span></span> RSVP</p><h2 id="rsvp-title">Count me in.</h2><p class="section-note">The getaway is planned for 15 guests. Registration opens once dates are announced. You can save your RSVP draft on this device in the meantime.</p></div>
+<form id="rsvp-form">
+<div class="form-row"><label>Name<input name="name" autocomplete="name" maxlength="120" required></label><label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label></div>
+<label>Party size<select name="guests"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select></label>
+<fieldset><legend>What are you coming for?</legend><div class="preferences">
+<label><input type="checkbox" name="interest" value="Food"> Food</label>
+<label><input type="checkbox" name="interest" value="Music"> Music</label>
+<label><input type="checkbox" name="interest" value="Treks"> Treks</label>
+<label><input type="checkbox" name="interest" value="Camping"> Camping</label>
+</div></fieldset>
+<button class="primary" type="submit">Save RSVP draft</button>
+<p id="rsvp-status" role="status"></p>
+</form></div></section>
+<section class="details" id="details"><div><p class="eyebrow"><span></span> Event details</p><h2>See you in the forest.</h2></div><div><p><strong>Where</strong><br>McCluskieganj, Jharkhand</p><p><strong>When</strong><br>Dates, timings and registration details to be announced.</p><p><strong>Group size</strong><br>15 guests</p></div></section>
+</main><footer><a href="#">Nana Weekender ✳</a><span>McCluskieganj, Jharkhand</span></footer>
+</body></html>
